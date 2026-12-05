@@ -30,8 +30,8 @@
                 {
                     "type" : "git",
                     "url" : "https://github.com/GS90/Convertidor",
-                    "tag": "1.6.0",
-                    "commit": "17c84fb4e3bd917c9eda5413c0b31b33aa2233d2"
+                    "tag": "1.6.2",
+                    "commit": "a2bbcd0926f48b4028539537ec079bc4f11c85c8"
                 }
             ]
         }
